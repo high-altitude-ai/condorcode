@@ -1,11 +1,12 @@
 # CondorCode 🦅
 
 > **CLI coding agent powered by local LLMs — a fully offline alternative to Claude Code**
+> 🚧 **Concept / design document** — the code for this project is not published yet. This README describes the target design.
 
 [![Python](https://img.shields.io/badge/Python-3.12-3572A5?style=flat-square&logo=python)](https://python.org)
 [![Ollama](https://img.shields.io/badge/Ollama-compatible-black?style=flat-square)](https://ollama.ai)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)]()
+[![Status](https://img.shields.io/badge/Status-Design_stage-yellow?style=flat-square)]()
 
 CondorCode is an open-source CLI coding agent that runs **entirely on your machine** using local LLMs via Ollama or LM Studio. Inspired by the architecture of Claude Code, it has been redesigned from the ground up to work with open-source models — no API key, no cloud, no cost.
 
